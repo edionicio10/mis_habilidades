@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnosticar y reparar proyectos"
+  short_description: "Revisa software, corrige fallos y verifica resultados"
+  default_prompt: "Usá $diagnosticar-reparar-proyectos para revisar este proyecto, reproducir sus problemas y aplicar correcciones verificadas."
